@@ -11,5 +11,12 @@
       "depNameTemplate": "kubernetes-sigs/kind",
       "datasourceTemplate": "github-releases"
     }
+  ],
+  "packageRules": [
+    {
+      "description": "ShellCheck 0.12.0 fails make lint: lioramilbaum/platform#31.",
+      "matchDepNames": ["shellcheck"],
+      "allowedVersions": "<0.12.0"
+    }
   ]
 }
