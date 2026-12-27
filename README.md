@@ -4,7 +4,7 @@ A minimal kind platform: a checksum-pinned kind binary, a digest-pinned kind nod
 
 ## Developer lifecycle
 
-Install Bash, curl, jq, a SHA256 utility, and Docker. Docker must support Linux ARM64 containers. ShellCheck is recommended.
+Install Bash, curl, jq, a SHA256 utility, and Docker. Docker must support Linux ARM64 containers. ShellCheck is recommended: `mise install` installs the version pinned in `mise.toml`, which CI also uses.
 
 ```bash
 make tools          # fetch the pinned kind binary
